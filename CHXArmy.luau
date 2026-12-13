@@ -955,7 +955,7 @@ local v113
 if type(v55.CHX_UI_FILE) == "string" and isfile and isfile(v55.CHX_UI_FILE) then
     v113 = readfile(v55.CHX_UI_FILE)
 else
-    v113 = game:HttpGet("https://raw.githubusercontent.com/Danzi3103/CHXHub/refs/heads/main/CHXHub2.txt")
+    v113 = game:HttpGet(https://raw.githubusercontent.com/CHXHub/CHXHub/refs/heads/main/CHXHub2.txt")
 end
 local v114 = loadstring(v113)()
 v114:MainCredit({Discord = "https://www.youtube.com/watch?v=xvFZjo5PgG0"})
